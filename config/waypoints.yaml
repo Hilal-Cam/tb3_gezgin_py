@@ -1,0 +1,6 @@
+gezgin_node:
+  ros__parameters:
+    waypoints: [0.0]
+    waypoints_x: [1.0, 1.5, 0.0, -1.0, 0.0]
+    waypoints_y: [0.0, 1.0, 1.5, 0.5, 0.0]
+    waypoints_yaw: [0.0, 1.57, 3.14, -1.57, 0.0]
